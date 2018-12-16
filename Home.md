@@ -1,1 +1,3 @@
-Welcome to the Laravel-Taggy wiki!
+# Welcome to the Laravel-Taggy wiki!
+
+An Eloquent tagging package for Laravel Framework.
